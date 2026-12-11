@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProofLens – Verify what you read</title>
+<meta name="description" content="Paste a headline or claim. ProofLens checks it against reliable sources.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+
+<header class="nav">
+  <div class="logo"><span class="dot"></span>ProofLens</div>
+  <a class="nav-link" href="#how">How it works</a>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">AI-powered fact checking</p>
+    <h1>See the <span class="grad">proof</span> behind<br>every headline.</h1>
+    <p class="sub">Paste an article, headline or social media claim. We extract the key claims and check each one against trusted sources.</p>
+
+    <div class="card input-card">
+      <textarea id="input" rows="5" placeholder="Paste a news headline, article or claim here…"></textarea>
+      <div class="row">
+        <span class="hint" id="count">0 characters</span>
+        <button class="btn" id="go"><span>Verify now</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" class="results hidden">
+    <div class="summary" id="summary"></div>
+    <div id="claims"></div>
+    <div class="actions">
+      <button class="btn ghost" id="share"><span>Copy shareable report link</span></button>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="card"><b>1</b><h3>Extract</h3><p>AI pulls out the factual claims worth checking.</p></div>
+      <div class="card"><b>2</b><h3>Search</h3><p>Each claim is compared against reliable online sources.</p></div>
+      <div class="card"><b>3</b><h3>Explain</h3><p>Get a verdict, the reasoning and links to the evidence.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>© ProofLens · Always double-check important information yourself.</footer>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
